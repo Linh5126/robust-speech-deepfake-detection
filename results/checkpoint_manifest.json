@@ -1,0 +1,42 @@
+[
+  {
+    "model": "baseline",
+    "tag": "baseline",
+    "source": "note1",
+    "file": "checkpoints/baseline.pt",
+    "sha256": "213f9afd0ac93734f34b9c621811b8919619b860ae7c34b2114d61a2be0f5b27",
+    "bytes": 1277557
+  },
+  {
+    "model": "robust",
+    "tag": "robust",
+    "source": "note2",
+    "file": "checkpoints/robust_v1.pt",
+    "sha256": "81ea45755ff5bc3c865c27a283751105cf276cfd0a4138c138e6ee2ab9482ed7",
+    "bytes": 1277557
+  },
+  {
+    "model": "robust_v2",
+    "tag": "robust_v2",
+    "source": "note7",
+    "file": "checkpoints/robust_v2.pt",
+    "sha256": "71601d88e84f6900f2e6720dc6d61d91b89003176cbf7fce1a6cc8978f7e05b2",
+    "bytes": 3762185
+  },
+  {
+    "model": "robust_v2_nocons",
+    "tag": "robust_v2_nocons",
+    "source": "note9",
+    "file": "checkpoints/robust_v2_nocons.pt",
+    "sha256": "6616afeabe1e226c2b0a86d639750b8f8ed67ba42d5679fa4af4b0d4ef548e5c",
+    "bytes": 3760329
+  },
+  {
+    "model": "repeat",
+    "tag": "robust_v2_nocons_seed2026",
+    "source": "note15",
+    "file": "checkpoints/robust_v2_nocons_seed2026.pt",
+    "sha256": "3db20662d435e5734e8dfa29865696f62dbe093cb1e3fd362aaa3d610f74f602",
+    "bytes": 3760329
+  }
+]

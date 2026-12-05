@@ -1,0 +1,54 @@
+{
+  "ablation_checkpoint": "note09/robust_aasist_outputs/experiments/robust_v2_nocons/best.pt",
+  "ablation_sha256": "6616afeabe1e226c2b0a86d639750b8f8ed67ba42d5679fa4af4b0d4ef548e5c",
+  "historical_eval_root": "note08/aasist_v2_evaluation/full/all",
+  "historical_model_sources": {
+    "baseline": "note03/experiments/baseline/best.pt",
+    "robust": "note03/experiments/robust/best.pt",
+    "robust_v2": "note07/experiments/robust_v2/best.pt"
+  },
+  "historical_score_fingerprints": {
+    "baseline": "213f9afd0ac93734f34b9c621811b8919619b860ae7c34b2114d61a2be0f5b27",
+    "robust": "81ea45755ff5bc3c865c27a283751105cf276cfd0a4138c138e6ee2ab9482ed7",
+    "robust_v2": "71601d88e84f6900f2e6720dc6d61d91b89003176cbf7fce1a6cc8978f7e05b2"
+  },
+  "seed": 1234,
+  "samples_per_class": 2000,
+  "conditions": [
+    "clean",
+    "white_snr20",
+    "white_snr10",
+    "white_snr05",
+    "white_snr00",
+    "pink_snr10",
+    "pink_snr00",
+    "reverb_rt30",
+    "reverb_rt60",
+    "reverb_rt100",
+    "mp3_128",
+    "mp3_064",
+    "mp3_032",
+    "opus_064",
+    "opus_032",
+    "opus_016",
+    "resample_08k",
+    "lowpass_3k",
+    "lowpass_2k",
+    "gain_minus6",
+    "noise10_mp3_32",
+    "pink05_opus16",
+    "reverb06_opus32",
+    "white05_reverb03",
+    "noise10_resample8_mp3"
+  ],
+  "dev_thresholds": {
+    "baseline": -1.2298176692830889,
+    "robust": 1.2344274918879932,
+    "robust_v2": 1.3214048063365802,
+    "robust_v2_nocons": -0.48431893808875615
+  },
+  "bootstrap_reps": 300,
+  "score_definition": "logit_spoof - logit_bonafide",
+  "note": "Same 4k IDs and transforms as Notebook 08. Synthetic transformations; no RADAR for model selection.",
+  "path_note": "Kaggle mount paths normalized to notebook identifiers for repository distribution."
+}

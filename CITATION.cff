@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this coursework, cite the original AASIST paper and acknowledge this project."
+title: "Robust Speech Deepfake Detection under Real-World Media Transformations"
+type: software
+authors:
+  - family-names: Le
+    given-names: Xuan Song Linh
+version: "1.0.0"

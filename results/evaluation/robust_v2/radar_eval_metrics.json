@@ -1,0 +1,16 @@
+{
+  "n": 102725,
+  "n_bonafide": 50000,
+  "n_spoof": 52725,
+  "eer_pct": 44.978,
+  "eer_threshold": 3.7819249242544175,
+  "decision_threshold": 1.3214048063365802,
+  "auc": 0.5834364028449501,
+  "f1": 0.6553447765835603,
+  "accuracy": 0.5576636651253346,
+  "precision": 0.5460474757944233,
+  "recall": 0.8193456614509246,
+  "dataset": "radar_eval",
+  "crops": 3,
+  "subset": false
+}

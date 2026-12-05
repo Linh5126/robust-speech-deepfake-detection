@@ -1,0 +1,54 @@
+{
+  "models": {
+    "baseline": {
+      "name": "AASIST Baseline",
+      "tag": "baseline",
+      "seed": 1234,
+      "threshold": -1.2298176692830889,
+      "sha256": "213f9afd0ac93734f34b9c621811b8919619b860ae7c34b2114d61a2be0f5b27",
+      "checkpoint": "checkpoints/baseline.pt",
+      "required": true,
+      "cons_weight": null
+    },
+    "robust": {
+      "name": "Robust V1",
+      "tag": "robust",
+      "seed": 1234,
+      "threshold": 1.2344274918879932,
+      "sha256": "81ea45755ff5bc3c865c27a283751105cf276cfd0a4138c138e6ee2ab9482ed7",
+      "checkpoint": "checkpoints/robust_v1.pt",
+      "required": true,
+      "cons_weight": null
+    },
+    "robust_v2": {
+      "name": "Robust V2 (λ=0,20)",
+      "tag": "robust_v2",
+      "seed": 1234,
+      "threshold": 1.3214048063365802,
+      "sha256": "71601d88e84f6900f2e6720dc6d61d91b89003176cbf7fce1a6cc8978f7e05b2",
+      "checkpoint": "checkpoints/robust_v2.pt",
+      "required": true,
+      "cons_weight": 0.2
+    },
+    "robust_v2_nocons": {
+      "name": "Robust V2 (λ=0; seed 1234)",
+      "tag": "robust_v2_nocons",
+      "seed": 1234,
+      "threshold": -0.48431893808875615,
+      "sha256": "6616afeabe1e226c2b0a86d639750b8f8ed67ba42d5679fa4af4b0d4ef548e5c",
+      "checkpoint": "checkpoints/robust_v2_nocons.pt",
+      "required": true,
+      "cons_weight": 0.0
+    },
+    "repeat": {
+      "name": "Robust V2 (λ=0; seed 2026)",
+      "tag": "robust_v2_nocons_seed2026",
+      "seed": 2026,
+      "threshold": null,
+      "sha256": "3db20662d435e5734e8dfa29865696f62dbe093cb1e3fd362aaa3d610f74f602",
+      "checkpoint": "checkpoints/robust_v2_nocons_seed2026.pt",
+      "required": false,
+      "cons_weight": 0.0
+    }
+  }
+}

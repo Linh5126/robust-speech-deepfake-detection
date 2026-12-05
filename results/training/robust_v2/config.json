@@ -1,0 +1,26 @@
+{
+  "tag": "robust_v2",
+  "epochs": 15,
+  "batch_size": 6,
+  "accum_steps": 2,
+  "num_workers": 2,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "seed": 1234,
+  "max_train": 0,
+  "max_dev": 4000,
+  "aug_prob": 0.85,
+  "compose_prob": 0.12,
+  "cons_weight": 0.2,
+  "temperature": 2.0,
+  "cons_warmup": 3,
+  "init": "scratch",
+  "precision": "FP32",
+  "group_weights": {
+    "noise": 0.25,
+    "reverb": 0.25,
+    "codec": 0.2,
+    "channel": 0.2,
+    "gain": 0.1
+  }
+}
